@@ -67,10 +67,10 @@ Mesmo padrão estrutural do `apresentacao/` do Plugin IA Combativa-Adv-OS (palet
 
 | | |
 |---|---|
-| Marketplace (instalação) | https://github.com/sbroggioadv/triagem-pro-marketplace |
-| Plugin source | https://github.com/sbroggioadv/triagem-pro |
-| Releases | https://github.com/sbroggioadv/triagem-pro/releases |
-| Issues / suporte | https://github.com/sbroggioadv/triagem-pro/issues |
+| Marketplace (instalação) | https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace |
+| Plugin source | https://github.com/luissbroggio/triagem-pro |
+| Releases | https://github.com/luissbroggio/triagem-pro/releases |
+| Issues / suporte | https://github.com/luissbroggio/triagem-pro/issues |
 | Página de venda Kirvano | (preencher após criar o produto na Kirvano) |
 
 ---

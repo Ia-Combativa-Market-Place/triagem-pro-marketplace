@@ -25,7 +25,7 @@ Marketplace oficial do **Triagem Pro** para Claude Code e Claude Cowork.
 3. Cole:
 
 ```
-https://github.com/sbroggioadv/triagem-pro-marketplace
+https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace
 ```
 
 4. Selecione `triagem-pro` na lista de plugins disponíveis e clique em **Install**
@@ -33,7 +33,7 @@ https://github.com/sbroggioadv/triagem-pro-marketplace
 ## Como instalar (Claude Code CLI)
 
 ```
-/plugin marketplace add https://github.com/sbroggioadv/triagem-pro-marketplace
+/plugin marketplace add https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace
 /plugin install triagem-pro
 ```
 
@@ -53,7 +53,7 @@ Digite no chat do Claude:
 /configurar
 ```
 
-Em 15 minutos o agente está pronto. Detalhes completos em [INSTALAR.md do plugin](https://github.com/sbroggioadv/triagem-pro/blob/main/INSTALAR.md).
+Em 15 minutos o agente está pronto. Detalhes completos em [INSTALAR.md do plugin](https://github.com/luissbroggio/triagem-pro/blob/main/INSTALAR.md).
 
 ## Status
 
@@ -62,7 +62,7 @@ Em 15 minutos o agente está pronto. Detalhes completos em [INSTALAR.md do plugi
 
 ## Plugin source
 
-[github.com/sbroggioadv/triagem-pro](https://github.com/sbroggioadv/triagem-pro)
+[github.com/luissbroggio/triagem-pro](https://github.com/luissbroggio/triagem-pro)
 
 ---
 

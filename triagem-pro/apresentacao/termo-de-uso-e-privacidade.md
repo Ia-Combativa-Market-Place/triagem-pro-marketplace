@@ -168,6 +168,6 @@ O Titular pode modificar estes termos a qualquer tempo, publicando a versão atu
 **Triagem Pro v0.2.0**
 Copyright © 2026 [NOME COMPLETO DO TITULAR]. Todos os direitos reservados.
 
-**Repositório oficial:** https://github.com/sbroggioadv/triagem-pro
-**Marketplace:** https://github.com/sbroggioadv/triagem-pro-marketplace
-**Issues / suporte:** https://github.com/sbroggioadv/triagem-pro/issues
+**Repositório oficial:** https://github.com/luissbroggio/triagem-pro
+**Marketplace:** https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace
+**Issues / suporte:** https://github.com/luissbroggio/triagem-pro/issues

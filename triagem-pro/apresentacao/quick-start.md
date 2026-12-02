@@ -19,7 +19,7 @@ No Claude Cowork:
 1. Abra **Plugins → Marketplace → Adicionar**
 2. Cole esta URL:
    ```
-   https://github.com/sbroggioadv/triagem-pro-marketplace
+   https://github.com/Ia-Combativa-Market-Place/triagem-pro-marketplace
    ```
 3. Confirme
 
@@ -76,7 +76,7 @@ Tudo roda **na sua sessão Cowork**. Nenhum dado seu passa por servidor nosso. N
 
 Veja o **MANUAL.pdf** completo (vem no ZIP da Kirvano) — Parte 7 tem FAQ + Troubleshooting.
 
-Ou abra issue: https://github.com/sbroggioadv/triagem-pro/issues
+Ou abra issue: https://github.com/luissbroggio/triagem-pro/issues
 
 ---
 

@@ -2,7 +2,7 @@
   "name": "triagem-pro-marketplace",
   "owner": {
     "name": "Triagem Pro",
-    "url": "https://github.com/sbroggioadv/triagem-pro"
+    "url": "https://github.com/luissbroggio/triagem-pro"
   },
   "plugins": [
     {
@@ -12,10 +12,10 @@
       "version": "0.2.5",
       "author": {
         "name": "Triagem Pro",
-        "url": "https://github.com/sbroggioadv/triagem-pro"
+        "url": "https://github.com/luissbroggio/triagem-pro"
       },
-      "homepage": "https://github.com/sbroggioadv/triagem-pro",
-      "repository": "https://github.com/sbroggioadv/triagem-pro",
+      "homepage": "https://github.com/luissbroggio/triagem-pro",
+      "repository": "https://github.com/luissbroggio/triagem-pro",
       "license": "UNLICENSED",
       "category": "productivity",
       "keywords": [
